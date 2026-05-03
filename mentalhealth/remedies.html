@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Awareness</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <style>
+        /* Global Reset and Basic Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        header {
+            background: #00796b; 
+            color: #e0f2f1; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 20px 40px; 
+        }
+        header .logo {
+            height: 120px; 
+            width: 120px; 
+            border-radius: 15px; 
+            border: 5px solid #ffffff; 
+            object-fit: cover; 
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+        }
+        header h1 {
+            font-family: 'Pacifico', cursive; 
+            font-size: 36px; 
+            font-weight: 400; 
+            margin-left: 15px; 
+            color: #ffffff; 
+        }
+        nav {
+            display: flex; 
+            gap: 20px; 
+        }
+        nav a {
+            font-weight: 500; 
+            color: #e0f2f1; 
+            font-size: 16px; 
+        }
+        nav a:hover {
+            color: #80cbc4; 
+        }
+
+        #google_translate_element {
+            float: right;
+            margin-top: 10px;
+        }
+
+        main {
+            flex: 1; /* Takes up available space, pushing the footer down */
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .box-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+            width: 100%;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        /* Box Container Styling */
+        .box-container {
+            flex: 1; /* Pushes the footer to the bottom */
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        /* Box Styling */
+        .box {
+            border: 1px solid #ad0b6f;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .box:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Button Styling */
+        .btn, .action-btn {
+            display: inline-block;
+            margin: 10px 5px;
+            padding: 10px 20px;
+            font-size: 14px;
+            color: #333;
+            background-color:#adc31c;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .btn:hover, .action-btn:hover {
+            background-color: #ba2424;
+            border-color: #aaa;
+        }
+
+        /* Content Styling */
+        .content {
+            display: none;
+            text-align: left;
+        }
+
+        .media {
+            margin-top: 10px;
+        }
+
+        ul {
+            padding: 0;
+            margin: 10px 0;
+            list-style: none;
+        }
+
+        ul li {
+            margin: 5px 0;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: #007BFF;
+        }
+        a {
+    text-decoration: none;
+}
+
+
+        
+
+        
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="VCare4U" class="logo">
+        <h1>VCare4U</h1>
+        <nav>
+            <a href="/index.html">Home</a>
+            <a href="/diseases.html">Mental Health Diseases</a>
+            <a href="/tests.html">Self Assessment</a>
+            <a href="/remedies.html">Remedies</a>
+            <a href="/emergency.html">Emergency Contacts</a>
+            <a href="/feedback.html">Feedback</a>
+            <a href="/about.html">About Us</a>
+        </nav>
+        <div id="google_translate_element"></div>
+    </header>
+
+    <main>
+        <h2>Effective Remedies for Mental Health</h2>
+
+        
+            <!-- Content as per your provided sections -->
+            <div class="box-container">
+                <!-- Therapy Section -->
+                <div class="box">
+                    <button class="btn" onclick="toggleContent('therapyContent')">Therapy</button>
+                    <div id="therapyContent" class="content">
+                        <p><strong>Cognitive Behavioral Therapy (CBT):</strong> CBT helps individuals identify and challenge negative thought patterns and behaviors.</p>
+                        <button class="action-btn" onclick="toggleVideo('therapyVideo');">Show Video</button>
+                        <button class="action-btn" onclick="toggleLinks('therapyLinks');">Show Links</button>
+            
+                        <!-- Video Section -->
+                        <div id="therapyVideo" class="media" style="display:none;">
+                            <video width="100%" height="240" controls>
+                                <source src="cognitive.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+            
+                        <!-- Links Section -->
+                        <div id="therapyLinks" class="media" style="display:none;">
+                            <ul>
+                            <li><a href="https://www.youtube.com/watch?v=mCWJ5icSNtY&list=PLWrFlVZeq5vwmEGXEX08vu87-x8q6JmFp" target="_blank">CBT 1</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=ajWY9EBAjeE" target="_blank"> Guide to CBT</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=ajWY9EBAjeE" target="_blank"> CBT Techniques</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=yB_9qemHh64" target="_blank"> CBT Telugu</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=BEK1DYMHLfQ" target="_blank"> CBT Urdu</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=ZdyOwZ4_RnI" target="_blank"> Guide to CBT</a></li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+            
+                <!-- Medication Section -->
+                <div class="box">
+                    <button class="btn" onclick="toggleContent('medicationContent')">Medication</button>
+                    <div id="medicationContent" class="content">
+                        <p><strong>Medication:</strong> Plays a crucial role in treating mental health conditions.</p>
+                        <button class="action-btn" onclick="toggleVideo('medicationVideo');">Show Video</button>
+                        <button class="action-btn" onclick="toggleLinks('medicationLinks');">Show Links</button>
+            
+                        <!-- Video Section -->
+                        <div id="medicationVideo" class="media" style="display:none;">
+                            <video width="100%" height="240" controls>
+                                <source src="medication.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+            
+                        <!-- Links Section -->
+                        <div id="medicationLinks" class="media" style="display:none;">
+                            <ul>
+                                <li><a href="https://www.youtube.com/watch?v=b7OSWWR9al4" target="_blank">Medication Information</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=LrPTGcmqN9w" target="_blank">Medication Information</a></li>
+                                
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <button class="btn" onclick="toggleContent('meditationContent')">Meditation and Mindfulness</button>
+                    <div id="meditationContent" class="content">
+                        <p><strong>Meditation and Mindfulness:</strong> Effective practices for enhancing mental clarity and reducing stress.</p>
+                        <button class="action-btn" onclick="toggleVideo('meditationVideo');">Show Video</button>
+                        <button class="action-btn" onclick="toggleLinks('meditationLinks');">Show Links</button>
+                
+                        <!-- Video Section -->
+                        <div id="meditationVideo" class="media" style="display:none;">
+                            <video width="100%" height="240" controls>
+                                <source src="meditation.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                
+                        <!-- Links Section -->
+                        <div id="meditationLinks" class="media" style="display:none;">
+                            <ul>
+                                <li><a href="https://www.headspace.com" target="_blank">Headspace</a></li>
+                                <li><a href="https://www.mindful.org" target="_blank">Mindful</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=xRxT9cOKiM8" target="_blank">Meditation</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=jb0x1VZtdaA" target="_blank">Mindfulness</a></li>
+                                                        </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <button class="btn" onclick="toggleContent('exerciseContent')">Physical Exercise</button>
+                    <div id="exerciseContent" class="content">
+                        <p><strong>Physical Exercise:</strong> Vital for maintaining overall mental and physical health.</p>
+                        <button class="action-btn" onclick="toggleVideo('exerciseVideo');">Show Video</button>
+                        <button class="action-btn" onclick="toggleLinks('exerciseLinks');">Show Links</button>
+                
+                        <!-- Video Section -->
+                        <div id="exerciseVideo" class="media" style="display:none;">
+                            <video width="100%" height="240" controls>
+                                <source src="exercise.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                
+                        <!-- Links Section -->
+                        <div id="exerciseLinks" class="media" style="display:none;">
+                            <ul>
+                                <li><a href="https://www.acefitness.org" target="_blank">ACE Fitness</a></li>
+                                <li><a href="https://www.cdc.gov/physicalactivity" target="_blank">CDC - Physical Activity</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=ah4PAK18Rtg" target="_blank">Exericse 1</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=RFuYcIy6Vxc" target="_blank">CBT exercise</a></li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <button class="btn" onclick="toggleContent('breathingContent')">Breathing Exercises</button>
+                    <div id="breathingContent" class="content">
+                        <p><strong>Breathing Exercises:</strong> Simple techniques to promote relaxation and reduce anxiety.</p>
+                        <button class="action-btn" onclick="toggleVideo('breathingVideo');">Show Video</button>
+                        <button class="action-btn" onclick="toggleLinks('breathingLinks');">Show Links</button>
+                
+                        <!-- Video Section -->
+                        <div id="breathingVideo" class="media" style="display:none;">
+                            <video width="100%" height="240" controls>
+                                <source src="breathing.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                
+                        <!-- Links Section -->
+                        <div id="breathingLinks" class="media" style="display:none;">
+                            <ul>
+                                <li><a href="https://www.breathing.com" target="_blank">Breathing.com</a></li>
+                                <li><a href="https://www.healthline.com" target="_blank">Healthline - Breathing Techniques</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=lPJAtHWq08k" target="_blank">Breathing Techniques</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <button class="btn" onclick="toggleContent('journalContent')">Journal Writing</button>
+                    <div id="journalContent" class="content">
+                        <p><strong>Journal Writing:</strong> A therapeutic tool for organizing thoughts and processing emotions.</p>
+                        <button class="action-btn" onclick="toggleVideo('journalVideo');">Show Video</button>
+                        <button class="action-btn" onclick="toggleLinks('journalLinks');">Show Links</button>
+                
+                        <!-- Video Section -->
+                        <div id="journalVideo" class="media" style="display:none;">
+                            <video width="100%" height="240" controls>
+                                <source src="journal.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                
+                        <!-- Links Section -->
+                        <div id="journalLinks" class="media" style="display:none;">
+                            <ul>
+                                <li><a href="https://www.bulletjournal.com" target="_blank">Bullet Journal</a></li>
+                                <li><a href="https://www.psychologytoday.com" target="_blank">Psychology Today - Journaling</a></li>
+                                <li><a href="https://www.youtube.com/watch?v=gJdRH9XfHFI" target="_blank"> Journaling Tips</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add similar sections for Meditation, Physical Activity, and Support Groups -->
+            
+            
+           
+        </div>
+    </main>
+    <script>
+        function toggleContent(id) {
+              const content = document.getElementById(id);
+              content.style.display = content.style.display === "none" || content.style.display === "" ? "block" : "none";
+          }
+  
+          function toggleVideo(id) {
+              const videoSection = document.getElementById(id);
+              videoSection.style.display = videoSection.style.display === "none" || videoSection.style.display === "" ? "block" : "none";
+          }
+  
+          function toggleLinks(id) {
+              const linkSection = document.getElementById(id);
+              linkSection.style.display = linkSection.style.display === "none" || linkSection.style.display === "" ? "block" : "none";
+          }
+      </script>
+    <footer>
+        <p>&copy; 2024 VCare4U. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
